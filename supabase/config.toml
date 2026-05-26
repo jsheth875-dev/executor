@@ -1,0 +1,10 @@
+project_id = "ynhhvwdamynnvzqhldje"
+
+[functions.loan-assistant]
+verify_jwt = false
+
+[functions.parse-cibil]
+verify_jwt = false
+
+[functions.scan-kyc]
+verify_jwt = false

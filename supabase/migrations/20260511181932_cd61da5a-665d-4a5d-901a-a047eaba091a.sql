@@ -1,0 +1,1 @@
+ALTER TABLE public.banks ADD COLUMN IF NOT EXISTS roi_tiers jsonb NOT NULL DEFAULT '[]'::jsonb;
